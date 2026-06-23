@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skript Academy - Master Minecraft Server Scripting</title>
+  <meta name="description" content="Learn how to write custom scripts for Minecraft servers using Skript. Interactive lessons, multiple choice quizzes, and a code playground.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Mobile Header -->
+    <div class="mobile-header">
+      <div class="logo-text">
+        <h1 style="font-size: 1.15rem; font-weight: 700; background: linear-gradient(to right, #fff, #dfb2ff); -webkit-background-clip: text; -webkit-text-fill-color: transparent;">Skript Academy</h1>
+      </div>
+      <button class="mobile-menu-btn" id="mobile-menu-btn">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <div class="logo-icon">S</div>
+        <div class="logo-text">
+          <h1>Skript Academy</h1>
+          <span>MC Scripting</span>
+        </div>
+      </div>
+      
+      <!-- Progress Bar widget -->
+      <div class="sidebar-progress">
+        <div class="progress-info">
+          <span>Overall Progress</span>
+          <span class="progress-percent">0%</span>
+        </div>
+        <div class="progress-bar-container">
+          <div class="progress-bar-fill"></div>
+        </div>
+      </div>
+
+      <!-- Navigation links -->
+      <nav class="sidebar-nav">
+        <div class="nav-label">Learn</div>
+        <a class="nav-item active" data-target="dashboard">
+          <i class="fas fa-chart-pie"></i> Dashboard
+        </a>
+        <a class="nav-item" data-target="modules">
+          <i class="fas fa-book-open"></i> Skript Course
+        </a>
+        <a class="nav-item" data-target="quizzes">
+          <i class="fas fa-award"></i> Quiz Assessments
+        </a>
+        
+        <div class="nav-label">Resources</div>
+        <a class="nav-item" data-target="playground">
+          <i class="fas fa-terminal"></i> Code Playground
+        </a>
+        <a class="nav-item" data-target="documentation">
+          <i class="fas fa-bookmark"></i> Documentation
+        </a>
+      </nav>
+    </aside>
+
+    <!-- Main Workspace Content -->
+    <main class="main-content">
+      
+      <!-- Dashboard Section -->
+      <section id="dashboard" class="content-section active">
+        <!-- Injected by app.js -->
+      </section>
+
+      <!-- Modules List / Lessons Reader Section -->
+      <section id="modules" class="content-section">
+        <!-- Injected by app.js -->
+      </section>
+
+      <!-- Quiz Assessments Section -->
+      <section id="quizzes" class="content-section">
+        <!-- Injected by app.js -->
+      </section>
+
+      <!-- Code Playground Section -->
+      <section id="playground" class="content-section">
+        <!-- Injected by app.js -->
+      </section>
+
+      <!-- Documentation Section -->
+      <section id="documentation" class="content-section">
+        <!-- Injected by app.js -->
+      </section>
+
+    </main>
+
+  </div>
+
+  <!-- Scripts -->
+  <script id="skript-data-script" src="skript-data.js"></script>
+  <script id="app-script" src="app.js"></script>
+</body>
+</html>
